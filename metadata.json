@@ -1,0 +1,6 @@
+{
+  "name": "KrushiRakshak AI",
+  "description": "Comprehensive Farmer-Friendly AI Agriculture Assistant with Government Schemes, Multilingual Voice, Crop & Fertilizer Diagnosis, Marketplace & Equipment Rental",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
